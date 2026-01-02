@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  color: #3f3a36;
+  background: linear-gradient(180deg, #f7f5f3 0%, #ece7e2 100%);
+  transition: background 1s ease;
+  overflow-x: hidden;
+}
+
+/* FONDO QUE CAMBIA */
+body.middle {
+  background: linear-gradient(180deg, #f0ece8 0%, #e2dbd4 100%);
+}
+
+body.end {
+  background: linear-gradient(180deg, #e8e1da 0%, #d6cdc3 100%);
+}
+
+/* INTRO */
+.intro {
+  height: 100vh;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.spotify {
+  margin-top: 25px;
+  text-decoration: none;
+  color: #6b5f57;
+}
+
+.hint {
+  margin-top: 40px;
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+/* CARTA */
+.letter {
+  padding: 60px 20px 120px;
+  display: flex;
+  justify-content: center;
+}
+
+.text {
+  max-width: 360px;
+}
+
+.text p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.end {
+  margin-top: 40px;
+  font-style: italic;
+}
+
+/* BOTÓN */
+.why-btn {
+  background: none;
+  border: 1px solid #b8afa8;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.why-box {
+  display: none;
+  border-left: 2px solid #c7bdb5;
+  padding-left: 12px;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+/* CORAZONES */
+.heart {
+  position: fixed;
+  top: -20px;
+  color: rgba(255,255,255,0.75);
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
